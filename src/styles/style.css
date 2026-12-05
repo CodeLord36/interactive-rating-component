@@ -1,0 +1,9 @@
+@import "./_reset.css";
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
